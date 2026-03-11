@@ -1,2 +1,2 @@
 #First Repository
-this is my first repo pushed from my local setup
+this is my first repository pushed from my local setup
